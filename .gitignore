@@ -1,0 +1,7 @@
+*.vvp
+*.out
+*.log
+*.tmp
+.vscode/
+# Generated simulation waveforms
+/simulation/*.vcd
